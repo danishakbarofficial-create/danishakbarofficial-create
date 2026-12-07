@@ -1,0 +1,1998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conviction Audio Visual LLC — Premier AV Production & DJ Services | San Antonio, TX</title>
+  <meta name="description" content="Turnkey concert sound, intelligent stage lighting, LED video staging, and live DJ entertainment across San Antonio and Central Texas. Book your free consultation.">
+
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --bg-dark: #070709;
+      --bg-surface: #0e0e12;
+      --bg-card: #15151c;
+      --bg-card-hover: #1e1e28;
+      --primary: #ff2a2a;
+      --primary-dark: #d91b1b;
+      --primary-glow: rgba(255, 42, 42, 0.45);
+      --accent-orange: #ff6a00;
+      --accent-orange-glow: rgba(255, 106, 0, 0.4);
+      --accent-amber: #f59e0b;
+      --text-main: #f8fafc;
+      --text-muted: #9ca3af;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-glow: rgba(255, 42, 42, 0.35);
+      --font-display: 'Outfit', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow-card: 0 16px 36px -10px rgba(0, 0, 0, 0.7);
+      --transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* CONCEPT BANNER (Top Sticky) */
+    .concept-bar {
+      background: linear-gradient(90deg, #2b0c0c, #140707, #2b0c0c);
+      border-bottom: 1px solid rgba(255, 42, 42, 0.35);
+      padding: 10px 18px;
+      font-size: 13px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(14px);
+    }
+    .concept-bar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .concept-tag {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #ffe4e6;
+      font-weight: 500;
+    }
+    .concept-tag .badge {
+      background: linear-gradient(135deg, #ff2a2a, #ff6a00);
+      color: #fff;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .concept-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .concept-btn-original {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: var(--transition);
+    }
+    .concept-btn-original:hover {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+    }
+
+    /* NAVIGATION */
+    .navbar {
+      background: rgba(14, 14, 18, 0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+      position: sticky;
+      top: 41px;
+      z-index: 900;
+    }
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+    .brand-symbol {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #ff2a2a, #ff6a00);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 18px;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 16px var(--primary-glow);
+    }
+    .brand-text h1 {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      line-height: 1.1;
+    }
+    .brand-text span {
+      font-size: 11px;
+      color: var(--accent-orange);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+    .nav-links a:hover {
+      color: var(--text-main);
+    }
+
+    .nav-cta-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .nav-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      transition: var(--transition);
+    }
+    .nav-phone:hover {
+      border-color: var(--primary);
+      background: rgba(255, 42, 42, 0.1);
+    }
+    .nav-phone i {
+      color: var(--accent-orange);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff2a2a, #ff6a00);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 11px 22px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 18px rgba(255, 42, 42, 0.4);
+      transition: var(--transition);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 26px rgba(255, 42, 42, 0.65);
+      background: linear-gradient(135deg, #e61919, #e65c00);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 11px 22px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--border-subtle);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      padding: 70px 24px 60px;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 15%, rgba(255, 42, 42, 0.22), transparent 55%),
+                  radial-gradient(circle at 80% 40%, rgba(255, 106, 0, 0.15), transparent 50%),
+                  radial-gradient(circle at 20% 40%, rgba(220, 20, 60, 0.15), transparent 50%);
+    }
+    .hero-spotlight-left {
+      position: absolute;
+      top: -60px;
+      left: -80px;
+      width: 450px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(255, 42, 42, 0.3), transparent 70%);
+      filter: blur(60px);
+      pointer-events: none;
+    }
+    .hero-spotlight-right {
+      position: absolute;
+      top: -60px;
+      right: -80px;
+      width: 450px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(255, 106, 0, 0.25), transparent 70%);
+      filter: blur(60px);
+      pointer-events: none;
+    }
+
+    .hero-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Client's Official Artwork Integration */
+    .official-banner-showcase {
+      max-width: 900px;
+      margin: 0 auto 34px;
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(255, 42, 42, 0.35);
+      box-shadow: 0 12px 40px rgba(255, 42, 42, 0.25), 0 0 80px rgba(0, 0, 0, 0.8);
+      background: #000;
+    }
+    .official-banner-showcase img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .official-banner-showcase:hover img {
+      transform: scale(1.02);
+    }
+    .banner-verified-badge {
+      position: absolute;
+      bottom: 12px;
+      right: 14px;
+      background: rgba(14, 14, 18, 0.88);
+      border: 1px solid rgba(255, 42, 42, 0.5);
+      color: #ffe4e6;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 42, 42, 0.12);
+      border: 1px solid rgba(255, 42, 42, 0.35);
+      color: #fca5a5;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 22px;
+      letter-spacing: 0.3px;
+    }
+    .hero-pill i {
+      color: #ff6a00;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(34px, 5.2vw, 58px);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -1.2px;
+      margin-bottom: 16px;
+      text-transform: capitalize;
+    }
+    .hero-title span.gradient-text {
+      background: linear-gradient(135deg, #ffffff 25%, #ff8a8a 65%, #ff6a00 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-tagline-motto {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .hero-pillars-bar {
+      font-family: var(--font-display);
+      font-size: clamp(12px, 1.8vw, 15px);
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: var(--accent-orange);
+      text-transform: uppercase;
+    }
+    .hero-motto {
+      font-family: var(--font-display);
+      font-size: clamp(13px, 1.9vw, 16px);
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #e2e8f0;
+      text-transform: uppercase;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(15px, 1.8vw, 18px);
+      color: var(--text-muted);
+      max-width: 800px;
+      margin: 0 auto 34px;
+      line-height: 1.6;
+    }
+
+    .hero-cta-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 34px;
+    }
+    .btn-hero-primary {
+      font-size: 16px;
+      padding: 15px 32px;
+      border-radius: 12px;
+    }
+    .btn-hero-secondary {
+      font-size: 16px;
+      padding: 15px 30px;
+      border-radius: 12px;
+    }
+
+    /* Trust Pill Micro Badges */
+    .hero-trust-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: #cbd5e1;
+      font-weight: 500;
+    }
+    .trust-item i {
+      color: #ff6a00;
+      font-size: 14px;
+    }
+
+    /* TRUSTED BY / SECTORS */
+    .trusted-section {
+      padding: 38px 24px;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .trusted-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .trusted-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .trusted-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+    }
+    .partner-pill {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #cbd5e1;
+      transition: var(--transition);
+    }
+    .partner-pill:hover {
+      background: rgba(255, 42, 42, 0.08);
+      border-color: var(--primary);
+      transform: translateY(-2px);
+      color: #fff;
+    }
+    .partner-pill i {
+      color: var(--primary);
+      font-size: 16px;
+    }
+
+    /* 9 CORE DIVISIONS SECTION (Directly from Client's Official Graphic) */
+    .divisions-section {
+      padding: 80px 24px;
+      background: #09090c;
+    }
+    .divisions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .division-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      position: relative;
+      overflow: hidden;
+    }
+    .division-box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: linear-gradient(to bottom, #ff2a2a, #ff6a00);
+      opacity: 0.3;
+      transition: opacity 0.3s ease;
+    }
+    .division-box:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-glow);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(255, 42, 42, 0.15);
+    }
+    .division-box:hover::before {
+      opacity: 1;
+    }
+    .div-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .div-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      background: rgba(255, 42, 42, 0.12);
+      border: 1px solid rgba(255, 42, 42, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: #ff5252;
+    }
+    .div-title {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: #ff3333;
+    }
+    .div-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* INTERACTIVE QUOTE ESTIMATOR */
+    .calculator-section {
+      padding: 80px 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .calc-card {
+      background: linear-gradient(145deg, #131117, #0d0a0f);
+      border: 1px solid var(--border-glow);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+      position: relative;
+      overflow: hidden;
+    }
+    .calc-card::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 250px;
+      height: 250px;
+      background: radial-gradient(circle, rgba(255, 42, 42, 0.25), transparent 70%);
+      pointer-events: none;
+    }
+    .calc-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 36px;
+    }
+    .section-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-orange);
+      margin-bottom: 10px;
+    }
+    .calc-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.5vw, 36px);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .calc-header p {
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    .calc-form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+    .calc-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .calc-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .calc-select, .calc-input {
+      background: #08080c;
+      border: 1px solid var(--border-subtle);
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      transition: var(--transition);
+    }
+    .calc-select:focus, .calc-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(255, 42, 42, 0.2);
+    }
+
+    .calc-services-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #e2e8f0;
+      margin-bottom: 12px;
+    }
+    .services-checkbox-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .service-check-box {
+      background: #0a0a0f;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      user-select: none;
+      transition: var(--transition);
+    }
+    .service-check-box:hover {
+      border-color: rgba(255, 42, 42, 0.5);
+      background: rgba(255, 42, 42, 0.05);
+    }
+    .service-check-box.active {
+      border-color: var(--primary);
+      background: rgba(255, 42, 42, 0.12);
+    }
+    .service-check-box input {
+      accent-color: var(--primary);
+      width: 17px;
+      height: 17px;
+    }
+    .service-check-box span {
+      font-size: 13px;
+      font-weight: 500;
+      color: #cbd5e1;
+    }
+
+    .calc-result-box {
+      background: rgba(255, 42, 42, 0.08);
+      border: 1px dashed rgba(255, 42, 42, 0.4);
+      border-radius: var(--radius-md);
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .result-text h4 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .result-text p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .result-price {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 900;
+      color: #ff6a00;
+    }
+
+    /* SERVICES SECTION */
+    .services-section {
+      padding: 80px 24px;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-subtle);
+    }
+    .section-container {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .section-title-wrap {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 50px;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      margin-bottom: 14px;
+      letter-spacing: -0.5px;
+    }
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 26px;
+    }
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      transition: var(--transition);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .service-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-glow);
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-card);
+    }
+    .service-icon-wrap {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(255, 42, 42, 0.2), rgba(255, 106, 0, 0.2));
+      border: 1px solid rgba(255, 42, 42, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      color: #ff5252;
+      margin-bottom: 22px;
+    }
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .service-card p.service-summary {
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .service-features-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .service-features-list li {
+      font-size: 13px;
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .service-features-list li i {
+      color: #ff6a00;
+      font-size: 12px;
+    }
+    .service-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .service-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--accent-orange);
+    }
+    .btn-card-quote {
+      background: rgba(255, 42, 42, 0.12);
+      border: 1px solid rgba(255, 42, 42, 0.35);
+      color: #fca5a5;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .btn-card-quote:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* GALLERY / SOCIAL PROOF */
+    .gallery-section {
+      padding: 80px 24px;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .gallery-filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 34px;
+    }
+    .filter-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 16/11;
+      background: #111;
+      border: 1px solid var(--border-subtle);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(7, 7, 9, 0.94) 15%, rgba(7, 7, 9, 0.2) 60%, transparent 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 20px;
+      opacity: 0.95;
+    }
+    .gallery-overlay h4 {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .gallery-overlay span {
+      font-size: 12px;
+      color: var(--accent-orange);
+      font-weight: 500;
+    }
+
+    /* REVIEWS / TESTIMONIALS */
+    .reviews-section {
+      padding: 80px 24px;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-subtle);
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+    .review-card:hover {
+      border-color: rgba(255, 42, 42, 0.35);
+      transform: translateY(-3px);
+    }
+    .review-stars {
+      color: #fbbf24;
+      font-size: 14px;
+      margin-bottom: 14px;
+      display: flex;
+      gap: 3px;
+    }
+    .review-quote {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #e2e8f0;
+      margin-bottom: 22px;
+      font-style: italic;
+    }
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .author-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff2a2a, #ff6a00);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      color: #fff;
+    }
+    .author-info h5 {
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .author-info span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* FOUNDER SPOTLIGHT */
+    .founder-section {
+      padding: 80px 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .founder-card {
+      background: linear-gradient(135deg, #141117 0%, #0d0a0f 100%);
+      border: 1px solid var(--border-glow);
+      border-radius: var(--radius-lg);
+      padding: 44px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 40px;
+      align-items: center;
+      box-shadow: var(--shadow-card);
+    }
+    .founder-visual {
+      text-align: center;
+    }
+    .founder-img-box {
+      width: 220px;
+      height: 220px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, #ff2a2a, #ff6a00);
+      padding: 4px;
+      margin: 0 auto 16px;
+      box-shadow: 0 10px 30px rgba(255, 42, 42, 0.3);
+    }
+    .founder-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+    .founder-badge-tag {
+      background: rgba(255, 42, 42, 0.15);
+      border: 1px solid rgba(255, 42, 42, 0.3);
+      color: #fca5a5;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .founder-content h3 {
+      font-family: var(--font-display);
+      font-size: 30px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .founder-title {
+      color: var(--accent-orange);
+      font-weight: 600;
+      font-size: 15px;
+      margin-bottom: 18px;
+    }
+    .founder-bio {
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+    .founder-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+    .highlight-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .highlight-item i {
+      color: #ff6a00;
+    }
+
+    /* FINAL CTA BANNER */
+    .cta-banner {
+      padding: 80px 24px;
+      background: radial-gradient(circle at 50% 50%, rgba(255, 42, 42, 0.22), transparent 70%), var(--bg-surface);
+      border-top: 1px solid var(--border-subtle);
+      text-align: center;
+    }
+    .cta-banner-container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .cta-banner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 4.5vw, 44px);
+      font-weight: 900;
+      margin-bottom: 16px;
+      letter-spacing: -0.6px;
+    }
+    .cta-banner p {
+      color: var(--text-muted);
+      font-size: 17px;
+      margin-bottom: 32px;
+    }
+
+    /* FOOTER */
+    .footer {
+      background: #050507;
+      border-top: 1px solid var(--border-subtle);
+      padding: 50px 24px 80px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .footer-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+    .footer-brand h4 {
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .footer-links a:hover {
+      color: #fff;
+    }
+
+    /* MODAL */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 20px;
+    }
+    .modal-backdrop.active {
+      display: flex;
+    }
+    .modal-box {
+      background: #110e14;
+      border: 1px solid var(--border-glow);
+      border-radius: var(--radius-md);
+      max-width: 520px;
+      width: 100%;
+      padding: 34px;
+      position: relative;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+    }
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 20px;
+      cursor: pointer;
+    }
+    .modal-close:hover {
+      color: #fff;
+    }
+    .modal-box h3 {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .modal-box p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+    .modal-input {
+      width: 100%;
+      background: #08070a;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      color: #fff;
+      font-size: 14px;
+      margin-bottom: 14px;
+      outline: none;
+    }
+    .modal-input:focus {
+      border-color: var(--primary);
+    }
+
+    /* FLOATING MOBILE ACTION BAR */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(14, 14, 18, 0.95);
+      border-top: 1px solid var(--border-glow);
+      backdrop-filter: blur(14px);
+      padding: 10px 16px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 999;
+    }
+    @media (max-width: 768px) {
+      .mobile-bar { display: flex; }
+      .nav-links { display: none; }
+      .founder-card { grid-template-columns: 1fr; text-align: center; }
+      .founder-highlights { justify-content: center; }
+      .calc-card { padding: 24px; }
+      .hero { padding: 50px 16px 40px; }
+      .navbar { top: 62px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP STICKY CONCEPT BAR -->
+  <div class="concept-bar">
+    <div class="concept-bar-inner">
+      <div class="concept-tag">
+        <span class="badge">Live Design Concept</span>
+        <span>Custom Brand Redesign for <strong>Kelcey McDonald</strong> (Conviction Audio Visual LLC)</span>
+      </div>
+      <div class="concept-actions">
+        <a href="https://convictionaudiovisual.com" target="_blank" rel="noopener" class="concept-btn-original">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Original GoDaddy Site
+        </a>
+        <button onclick="openModal('Full Redesign Walkthrough')" class="btn-primary" style="padding: 5px 14px; font-size: 12px;">
+          <i class="fa-solid fa-check"></i> Request This Layout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVIGATION -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <div class="brand-symbol">CAV</div>
+        <div class="brand-text">
+          <h1>Conviction Audio Visual</h1>
+          <span>San Antonio & Central Texas</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#divisions">Divisions</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#estimator">Quote Estimator</a></li>
+        <li><a href="#gallery">Showcase</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#founder">About Kelcey</a></li>
+      </ul>
+
+      <div class="nav-cta-group">
+        <a href="tel:8302560770" class="nav-phone">
+          <i class="fa-solid fa-phone-volume"></i> (830) 256-0770
+        </a>
+        <button onclick="openModal('Free Consultation')" class="btn-primary">
+          <i class="fa-regular fa-calendar-check"></i> Book Consultation
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-spotlight-left"></div>
+    <div class="hero-spotlight-right"></div>
+    <div class="hero-container">
+      
+      <!-- Official Client Banner Feature -->
+      <div class="official-banner-showcase">
+        <img src="https://img1.wsimg.com/isteam/ip/9931640f-e4aa-48f0-aee9-17710dfb732a/convictionwebsitebanner.jpg" alt="Conviction Audio Visual LLC Official Brand Identity">
+        <div class="banner-verified-badge">
+          <i class="fa-solid fa-circle-check" style="color: #ff2a2a;"></i> Official Brand Identity • San Antonio, TX
+        </div>
+      </div>
+
+      <div class="hero-pill">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>Veteran & Hampton University Tech Alum • San Antonio, TX</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="gradient-text">Premier Audio Visual</span><br>Production Services
+      </h1>
+
+      <div class="hero-tagline-motto">
+        <div class="hero-pillars-bar">SOUND • LIGHT • VISION • PERFORMANCE • PURPOSE</div>
+        <div class="hero-motto">PRODUCING EXCELLENCE • CAPTIVATING AUDIENCES • BUILDING COMMUNITY</div>
+      </div>
+
+      <p class="hero-subtitle">
+        Turnkey concert-grade sound, intelligent moving lighting, 4K LED video staging, and elite live entertainment. We take the stress out of your event production so your audience is completely captivated.
+      </p>
+
+      <div class="hero-cta-wrap">
+        <a href="#estimator" class="btn-primary btn-hero-primary">
+          <i class="fa-solid fa-bolt"></i> Get Instant Event Quote
+        </a>
+        <button onclick="openModal('Hero Consultation Button')" class="btn-secondary btn-hero-secondary">
+          <i class="fa-regular fa-calendar"></i> Book Free Consultation
+        </button>
+        <a href="tel:8302560770" class="btn-secondary btn-hero-secondary" style="border-color: rgba(255, 106, 0, 0.4);">
+          <i class="fa-solid fa-phone"></i> Call (830) 256-0770
+        </a>
+      </div>
+
+      <!-- Trust Bar -->
+      <div class="hero-trust-bar">
+        <div class="trust-item"><i class="fa-solid fa-circle-check"></i> Zero Guesswork Transparent Quotes</div>
+        <div class="trust-item"><i class="fa-solid fa-circle-check"></i> Redundant On-Site Backup Gear</div>
+        <div class="trust-item"><i class="fa-solid fa-circle-check"></i> Fully Insured & Certified Sound Engineers</div>
+        <div class="trust-item"><i class="fa-solid fa-circle-check"></i> Scalable for 50 to 5,000+ Guests</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY / SECTORS SECTION -->
+  <section class="trusted-section">
+    <div class="trusted-container">
+      <div class="trusted-label">Trusted AV Production Partner Across Central Texas</div>
+      <div class="trusted-grid">
+        <div class="partner-pill"><i class="fa-solid fa-medal"></i> Military & DoD Balls</div>
+        <div class="partner-pill"><i class="fa-solid fa-church"></i> Churches & Faith Summits</div>
+        <div class="partner-pill"><i class="fa-solid fa-briefcase"></i> Corporate Galas & Conferences</div>
+        <div class="partner-pill"><i class="fa-solid fa-graduation-cap"></i> School Districts & Dances</div>
+        <div class="partner-pill"><i class="fa-solid fa-guitar"></i> Festivals & Live Concerts</div>
+        <div class="partner-pill"><i class="fa-solid fa-heart"></i> Weddings & Glow Parties</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 CORE DIVISIONS SECTION (Official Pillars from Artwork) -->
+  <section id="divisions" class="divisions-section">
+    <div class="section-container">
+      <div class="section-title-wrap">
+        <span class="section-badge">Comprehensive Solutions</span>
+        <h2 class="section-title">Conviction Audio Visual Divisions</h2>
+        <p class="section-desc">Our nine specialized branches cover every dimension of modern event execution, media engineering, and community building.</p>
+      </div>
+
+      <div class="divisions-grid">
+        <!-- 1. PRODUCTION -->
+        <div class="division-box">
+          <div class="div-top">
+            <div class="div-icon"><i class="fa-solid fa-sliders"></i></div>
+            <div class="div-title">Production</div>
+          </div>
+          <div class="div-desc">Professional audio, lighting, video, and stage production engineered for any scale or venue.</div>
+        </div>
+
+        <!-- 2. EVENTS -->
+        <div class="division-box">
+          <div class="div-top">
+            <div class="div-icon"><i class="fa-solid fa-calendar-star"></i></div>
+            <div class="div-title">Events</div>
+          </div>
+          <div class="div-desc">Expert planning and turnkey execution of corporate, private, community, and live festival events.</div>
+        </div>
+
+        <!-- 3. ENTERTAINMENT -->
+        <div class="division-box">
+          <div class="div-top">
+            <div class="div-icon"><i class="fa-solid fa-microphone-lines"></i></div>
+            <div class="div-title">Entertainment</div>
+          </div>
+          <div class="div-desc">DJ Conviction services, live performances, and unforgettable audience entertainment experiences.</div>
+        </div>
+
+        <!-- 4. SYSTEMS -->
+        <div class="division-box">
+          <div class="div-top">
+            <div class="div-icon"><i class="fa-solid fa-speaker"></i></div>
+            <div class="div-title">Systems</div>
+          </div>
+          <div class="div-desc">Design, permanent integration, and ongoing support for cutting-edge audio, lighting, and visual systems.</div>
+        </div>
+
+        <!-- 5. ACADEMY -->
+        <div class="division-box">
+          <div class="div-top">
+            <div class="div-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="div-title">Academy</div>
+          </div>
+          <div class="div-desc">Training, education, and mentorship programs for the next generation of creatives and AV technicians.</div>
+        </div>
+
+        <!-- 6. MEDIA -->
+        <div class="division-box">
+          <div class="div-top">
+            <div class="div-icon"><i class="fa-solid fa-camera"></i></div>
+            <div class="div-title">Media</div>
+          </div>
+          <div class="div-desc">Broadcast video production, event photography, high-definition content creation, and digital storytelling.</div>
+        </div>
+
+        <!-- 7. COMMUNITY -->
+        <div class="division-box">
+          <div class="div-top">
+            <div class="div-icon"><i class="fa-solid fa-users"></i></div>
+            <div class="div-title">Community</div>
+          </div>
+          <div class="div-desc">Building stronger local communities through impactful faith-based events, strategic partnerships, and outreach.</div>
+        </div>
+
+        <!-- 8. EVENT SAFETY -->
+        <div class="division-box">
+          <div class="div-top">
+            <div class="div-icon"><i class="fa-solid fa-shield-check"></i></div>
+            <div class="div-title">Event Safety</div>
+          </div>
+          <div class="div-desc">Ensuring safe, secure, rigging-certified, and code-compliant environments for every single gathering.</div>
+        </div>
+
+        <!-- 9. PRODUCTION NETWORK -->
+        <div class="division-box">
+          <div class="div-top">
+            <div class="div-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <div class="div-title">Production Network</div>
+          </div>
+          <div class="div-desc">Connecting premier industry talent, technical resources, and high-value opportunities across Texas.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE LIVE QUOTE ESTIMATOR -->
+  <section id="estimator" class="calculator-section">
+    <div class="calc-card">
+      <div class="calc-header">
+        <span class="section-badge">Fast & Easy</span>
+        <h2>Interactive Event Quote Calculator</h2>
+        <p>Get an instant tailored estimate for your event in under 30 seconds. No surprise fees.</p>
+      </div>
+
+      <div class="calc-form-grid">
+        <div class="calc-group">
+          <label class="calc-label"><i class="fa-solid fa-calendar-days"></i> Event Type</label>
+          <select id="calcEventType" class="calc-select" onchange="updateEstimate()">
+            <option value="corporate">Corporate Conference / Gala</option>
+            <option value="military">Military Ball / Formal Ceremony</option>
+            <option value="faith">Worship Summit / Faith Conference</option>
+            <option value="concert">Live Concert / Festival Stage</option>
+            <option value="wedding">Wedding Reception & Entertainment</option>
+            <option value="school">School Dance / Glow Party / Silent Disco</option>
+          </select>
+        </div>
+
+        <div class="calc-group">
+          <label class="calc-label"><i class="fa-solid fa-users"></i> Estimated Attendance</label>
+          <select id="calcAttendees" class="calc-select" onchange="updateEstimate()">
+            <option value="small">Intimate Gathering (Up to 150 guests)</option>
+            <option value="medium" selected>Mid-Size Venue (150 – 500 guests)</option>
+            <option value="large">Large Hall / Ballroom (500 – 1,500 guests)</option>
+            <option value="festival">Outdoor / Festival (1,500+ attendees)</option>
+          </select>
+        </div>
+
+        <div class="calc-group">
+          <label class="calc-label"><i class="fa-solid fa-location-dot"></i> Event Location</label>
+          <input type="text" id="calcCity" class="calc-input" value="San Antonio / Central TX" placeholder="e.g. San Antonio, Austin, Boerne">
+        </div>
+      </div>
+
+      <div class="calc-services-label"><i class="fa-solid fa-sliders"></i> Required AV Production Capabilities</div>
+      <div class="services-checkbox-grid">
+        <label class="service-check-box active">
+          <input type="checkbox" id="srvSound" checked onchange="updateEstimate()">
+          <span>Concert-Grade Sound & PA</span>
+        </label>
+        <label class="service-check-box active">
+          <input type="checkbox" id="srvLighting" checked onchange="updateEstimate()">
+          <span>Stage Lighting & Uplights</span>
+        </label>
+        <label class="service-check-box">
+          <input type="checkbox" id="srvVideo" onchange="updateEstimate()">
+          <span>LED Wall & Video Projection</span>
+        </label>
+        <label class="service-check-box active">
+          <input type="checkbox" id="srvDj" checked onchange="updateEstimate()">
+          <span>DJ Conviction Live Music</span>
+        </label>
+        <label class="service-check-box">
+          <input type="checkbox" id="srvStreaming" onchange="updateEstimate()">
+          <span>Live Multi-Cam Streaming</span>
+        </label>
+        <label class="service-check-box">
+          <input type="checkbox" id="srvSilent" onchange="updateEstimate()">
+          <span>Silent Disco Headphones</span>
+        </label>
+      </div>
+
+      <div class="calc-result-box">
+        <div class="result-text">
+          <h4 id="calcSummaryTitle">Mid-Size Production Package</h4>
+          <p id="calcSummaryDetail">Includes Line Array Sound + Moving Head Lighting + DJ Conviction Live Hosting + Certified Tech Setup.</p>
+        </div>
+        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+          <div>
+            <div style="font-size: 11px; text-transform: uppercase; color: var(--text-muted); font-weight: 600;">Estimated Range</div>
+            <div class="result-price" id="calcPriceDisplay">$1,850 – $2,800</div>
+          </div>
+          <button onclick="openModalWithDetails()" class="btn-primary" style="padding: 12px 24px;">
+            <i class="fa-solid fa-lock"></i> Lock In Date & Quote
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLEAR SERVICE CARDS -->
+  <section id="services" class="services-section">
+    <div class="section-container">
+      <div class="section-title-wrap">
+        <span class="section-badge">Full Spectrum Production</span>
+        <h2 class="section-title">Engineered For Flawless Execution</h2>
+        <p class="section-desc">From intimate corporate keynotes to high-energy glow parties and concert stages, our modular divisions deliver precision audio and visual immersion.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div>
+            <div class="service-icon-wrap"><i class="fa-solid fa-volume-high"></i></div>
+            <h3>Concert Sound & Live Audio</h3>
+            <p class="service-summary">Crystal clear acoustics engineered for speech intelligibility and deep, punchy bass that energizes the entire room without distortion.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> Pro digital line arrays & subwoofers</li>
+              <li><i class="fa-solid fa-check"></i> Wireless Shure/Sennheiser handhelds & lavaliers</li>
+              <li><i class="fa-solid fa-check"></i> Multi-channel digital consoles & audio recording</li>
+              <li><i class="fa-solid fa-check"></i> Dedicated FOH sound engineer on-site</li>
+            </ul>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-tag">Audio Engineering</span>
+            <button onclick="openModal('Concert Sound & Live Audio')" class="btn-card-quote">
+              Get Quote <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div>
+            <div class="service-icon-wrap"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3>Intelligent Stage Lighting</h3>
+            <p class="service-summary">Dynamic illumination that sets the exact mood—from elegant ambient room washes for galas to synchronized moving head beams for live shows.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> Moving head profile beams & spot fixtures</li>
+              <li><i class="fa-solid fa-check"></i> Wireless battery-powered RGBWA+UV uplighting</li>
+              <li><i class="fa-solid fa-check"></i> Stage trussing, totems & custom gobo monogram projection</li>
+              <li><i class="fa-solid fa-check"></i> DMX lighting programmer & atmospheric haze/fog</li>
+            </ul>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-tag">Lighting Design</span>
+            <button onclick="openModal('Intelligent Stage Lighting')" class="btn-card-quote">
+              Get Quote <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div>
+            <div class="service-icon-wrap"><i class="fa-solid fa-tv"></i></div>
+            <h3>Video Walls & Hybrid Streaming</h3>
+            <p class="service-summary">High-impact visual backdrops, ultra-bright presentation screens, and broadcast-quality live streaming for remote attendees.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> High-resolution indoor & outdoor LED video walls</li>
+              <li><i class="fa-solid fa-check"></i> Multi-camera PTZ & 4K camera switching</li>
+              <li><i class="fa-solid fa-check"></i> Live streaming to YouTube, Facebook & private portals</li>
+              <li><i class="fa-solid fa-check"></i> Seamless video switcher & confidence monitors</li>
+            </ul>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-tag">Video Production</span>
+            <button onclick="openModal('Video Walls & Live Streaming')" class="btn-card-quote">
+              Get Quote <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div>
+            <div class="service-icon-wrap"><i class="fa-solid fa-compact-disc"></i></div>
+            <h3>DJ Conviction & Live Entertainment</h3>
+            <p class="service-summary">Curated music programming that reads the crowd, maintains irresistible momentum, and keeps dance floors packed all night long.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> Master Emcee (MC) announcing & protocol timing</li>
+              <li><i class="fa-solid fa-check"></i> Genre-spanning clean & customizable playlists</li>
+              <li><i class="fa-solid fa-check"></i> Silent Disco packages (up to 300+ multi-channel headsets)</li>
+              <li><i class="fa-solid fa-check"></i> Glow Party production with blacklight UV cannons</li>
+            </ul>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-tag">Entertainment</span>
+            <button onclick="openModal('DJ Conviction Entertainment')" class="btn-card-quote">
+              Get Quote <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card">
+          <div>
+            <div class="service-icon-wrap"><i class="fa-solid fa-truck-ramp-box"></i></div>
+            <h3>AV Equipment Rental & Backline</h3>
+            <p class="service-summary">Reliable, tour-grade gear rentals for event planners, venues, and visiting artists who need top-tier equipment without technical headaches.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> Scalable speaker packages, subwoofers & monitors</li>
+              <li><i class="fa-solid fa-check"></i> Wireless microphone racks & IEM systems</li>
+              <li><i class="fa-solid fa-check"></i> Pipe & drape, staging risers, and power distribution</li>
+              <li><i class="fa-solid fa-check"></i> Flexible dry-hire or full technician delivery & teardown</li>
+            </ul>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-tag">Gear Rentals</span>
+            <button onclick="openModal('Equipment Rental')" class="btn-card-quote">
+              Get Quote <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card">
+          <div>
+            <div class="service-icon-wrap"><i class="fa-solid fa-sliders"></i></div>
+            <h3>Systems Integration & AV Training</h3>
+            <p class="service-summary">Permanent audio, video, and lighting installations for sanctuaries, community centers, and school auditoriums, paired with staff coaching.</p>
+            <ul class="service-features-list">
+              <li><i class="fa-solid fa-check"></i> Acoustic analysis & church audio tuning</li>
+              <li><i class="fa-solid fa-check"></i> Architectural lighting & DMX controller programming</li>
+              <li><i class="fa-solid fa-check"></i> Hands-on training for volunteer media teams</li>
+              <li><i class="fa-solid fa-check"></i> Preventive maintenance & equipment upgrades</li>
+            </ul>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-tag">Permanent Install</span>
+            <button onclick="openModal('Systems Integration & Training')" class="btn-card-quote">
+              Get Quote <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUAL SOCIAL PROOF & EVENT GALLERY -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-title-wrap">
+      <span class="section-badge">Live Production Portfolio</span>
+      <h2 class="section-title">See Conviction AV in Action</h2>
+      <p class="section-desc">Past events across Texas: Military Balls, glow parties, corporate conventions, and live concert stages.</p>
+    </div>
+
+    <div class="gallery-filters">
+      <button class="filter-btn active" onclick="filterGallery('all')">All Work</button>
+      <button class="filter-btn" onclick="filterGallery('concert')">Concerts & Stages</button>
+      <button class="filter-btn" onclick="filterGallery('lighting')">Lighting & Glow</button>
+      <button class="filter-btn" onclick="filterGallery('corporate')">Corporate & Formal</button>
+      <button class="filter-btn" onclick="filterGallery('dj')">DJ Conviction</button>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Item 1: Stage Lighting in Red/Amber -->
+      <div class="gallery-item" data-cat="concert lighting">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" alt="Concert Stage Lighting Rig" loading="lazy">
+        <div class="gallery-overlay">
+          <h4>Festival Mainstage Lighting</h4>
+          <span>Moving Beams & Atmospheric Haze</span>
+        </div>
+      </div>
+
+      <!-- Item 2: Pro Audio Board -->
+      <div class="gallery-item" data-cat="concert corporate">
+        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" alt="Digital Mixing Console" loading="lazy">
+        <div class="gallery-overlay">
+          <h4>32-Channel Digital FOH Console</h4>
+          <span>Precision Live Sound Engineering</span>
+        </div>
+      </div>
+
+      <!-- Item 3: DJ Conviction Live -->
+      <div class="gallery-item" data-cat="dj lighting">
+        <img src="https://images.unsplash.com/photo-1571266028243-3716f02d2d2e?auto=format&fit=crop&w=800&q=80" alt="DJ Performance Stage" loading="lazy">
+        <div class="gallery-overlay">
+          <h4>DJ Conviction Live Rig</h4>
+          <span>High-Energy Dance Floor Curation</span>
+        </div>
+      </div>
+
+      <!-- Item 4: Corporate Gala / Military Ball -->
+      <div class="gallery-item" data-cat="corporate">
+        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" alt="Corporate Gala Ballroom" loading="lazy">
+        <div class="gallery-overlay">
+          <h4>San Antonio Corporate Gala</h4>
+          <span>Wireless Uplighting & Crisp Keynote Audio</span>
+        </div>
+      </div>
+
+      <!-- Item 5: Glow Party & Silent Disco -->
+      <div class="gallery-item" data-cat="lighting dj">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=80" alt="Glow Party Lighting" loading="lazy">
+        <div class="gallery-overlay">
+          <h4>Silent Disco & Glow Experience</h4>
+          <span>Blacklight Cannons & Multi-Channel Audio</span>
+        </div>
+      </div>
+
+      <!-- Item 6: Faith Conference / Church -->
+      <div class="gallery-item" data-cat="corporate concert">
+        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80" alt="Worship Summit Production" loading="lazy">
+        <div class="gallery-overlay">
+          <h4>Worship Leadership Summit</h4>
+          <span>Line-Array Sound & Multi-Cam Stream</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT REVIEWS & SOCIAL PROOF -->
+  <section id="reviews" class="reviews-section">
+    <div class="section-container">
+      <div class="section-title-wrap">
+        <span class="section-badge">Client Testimonials</span>
+        <h2 class="section-title">Why Texas Event Planners Trust CAV</h2>
+        <p class="section-desc">Over 100+ events produced with zero audio dropouts and 5-star crowd reviews.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">"Kelcey and the Conviction AV crew took our annual gala to another level. The audio was so crisp that every speech was heard clearly in an 850-seat ballroom, and the stage lighting looked like a television broadcast."</p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar">MT</div>
+            <div class="author-info">
+              <h5>Marcus T.</h5>
+              <span>Director of Events, San Antonio Business Alliance</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">"As a military ball committee, protocol and timing are crucial. DJ Conviction provided perfect ceremony audio and then switched gears to an incredible dance party that kept everyone on the floor until midnight!"</p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar">SM</div>
+            <div class="author-info">
+              <h5>Lt. Col. Sarah M. (Ret.)</h5>
+              <span>Chair, JBSA Military Ball Committee</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">"It's rare to find an AV director who understands church acoustics and volunteer media teams as deeply as Kelcey. He tuned our sanctuary sound and trained our volunteers in a single weekend. Game changer."</p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar">DE</div>
+            <div class="author-info">
+              <h5>Pastor David E.</h5>
+              <span>Grace Fellowship Central Texas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER SPOTLIGHT: KELCEY MCDONALD -->
+  <section id="founder" class="founder-section">
+    <div class="founder-card">
+      <div class="founder-visual">
+        <div class="founder-img-box">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Kelcey McDonald - Founder">
+        </div>
+        <span class="founder-badge-tag">Founder & Chief Engineer</span>
+      </div>
+      <div class="founder-content">
+        <h3>Kelcey McDonald</h3>
+        <div class="founder-title">Founder, Conviction Audio Visual LLC & DJ Conviction</div>
+        <p class="founder-bio">
+          Kelcey began his musical journey as a vocalist and drummer in East St. Louis, Illinois, before studying <strong>Music Engineering Technology at Hampton University</strong>. Backed by extensive background in television engineering, live concert production, and event planning across Virginia and Texas, Kelcey brings unmatched technical rigor and musical passion to every client engagement.
+        </p>
+        <div class="founder-highlights">
+          <div class="highlight-item"><i class="fa-solid fa-graduation-cap"></i> Hampton Univ. Music Tech</div>
+          <div class="highlight-item"><i class="fa-solid fa-tv"></i> Broadcast TV Engineering Exp.</div>
+          <div class="highlight-item"><i class="fa-solid fa-compact-disc"></i> Certified Professional DJ</div>
+          <div class="highlight-item"><i class="fa-solid fa-award"></i> San Antonio Community Leader</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM CALL TO ACTION -->
+  <section class="cta-banner">
+    <div class="cta-banner-container">
+      <h2>Ready to Make Your Event Unforgettable?</h2>
+      <p>Dates fill quickly across San Antonio and Central Texas. Let's talk through your vision, budget, and technical requirements in a free 15-minute consultation.</p>
+      <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+        <button onclick="openModal('Bottom Banner CTA')" class="btn-primary" style="padding: 15px 36px; font-size: 16px;">
+          <i class="fa-solid fa-calendar-check"></i> Book Free Consultation
+        </button>
+        <a href="tel:8302560770" class="btn-secondary" style="padding: 15px 32px; font-size: 16px;">
+          <i class="fa-solid fa-phone"></i> (830) 256-0770
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h4>Conviction Audio Visual LLC</h4>
+        <p>Producing Excellence • Captivating Audiences • Building Community</p>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#divisions">Divisions</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#estimator">Quote</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="tel:8302560770">830-256-0770</a></li>
+        <li><a href="mailto:info@convictionaudiovisual.com">Email Us</a></li>
+      </ul>
+
+      <div style="font-size: 12px; color: #64748b;">
+        © 2026 Conviction Audio Visual LLC. All rights reserved. San Antonio, TX.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE FLOATING ACTION BAR -->
+  <div class="mobile-bar">
+    <a href="tel:8302560770" class="btn-secondary" style="flex: 1; justify-content: center; padding: 10px 8px; font-size: 13px;">
+      <i class="fa-solid fa-phone"></i> Call Now
+    </a>
+    <button onclick="openModal('Mobile Sticky Bar')" class="btn-primary" style="flex: 1.4; justify-content: center; padding: 10px 8px; font-size: 13px;">
+      <i class="fa-solid fa-bolt"></i> Fast Quote
+    </button>
+  </div>
+
+  <!-- CONSULTATION / QUOTE MODAL -->
+  <div id="bookingModal" class="modal-backdrop" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="modalTitle">Schedule Free Consultation</h3>
+      <p id="modalDesc">Tell us a bit about your event and Kelcey McDonald will connect directly with customized options and pricing.</p>
+
+      <form onsubmit="handleFormSubmit(event)">
+        <input type="text" class="modal-input" placeholder="Your Name" required>
+        <input type="email" class="modal-input" placeholder="Email Address" required>
+        <input type="tel" class="modal-input" placeholder="Phone Number" value="" required>
+        <input type="text" class="modal-input" id="modalServiceField" placeholder="Event Type / Preferred Service" value="General AV Production Consultation">
+        <textarea class="modal-input" rows="3" placeholder="Tell us about your date, venue, or budget (optional)" style="resize: none;"></textarea>
+
+        <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; padding: 13px;">
+          <i class="fa-solid fa-paper-plane"></i> Send Request to Kelcey
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // Price estimation dynamic calculator
+    function updateEstimate() {
+      const type = document.getElementById('calcEventType').value;
+      const size = document.getElementById('calcAttendees').value;
+      const srvSound = document.getElementById('srvSound').checked;
+      const srvLighting = document.getElementById('srvLighting').checked;
+      const srvVideo = document.getElementById('srvVideo').checked;
+      const srvDj = document.getElementById('srvDj').checked;
+      const srvStreaming = document.getElementById('srvStreaming').checked;
+      const srvSilent = document.getElementById('srvSilent').checked;
+
+      // Base pricing calculations
+      let baseLow = 750;
+      let baseHigh = 1200;
+
+      if (size === 'medium') { baseLow = 1400; baseHigh = 2200; }
+      else if (size === 'large') { baseLow = 2600; baseHigh = 4200; }
+      else if (size === 'festival') { baseLow = 4500; baseHigh = 7800; }
+
+      // Addons
+      if (srvLighting) { baseLow += 350; baseHigh += 600; }
+      if (srvVideo) { baseLow += 650; baseHigh += 1200; }
+      if (srvDj) { baseLow += 450; baseHigh += 800; }
+      if (srvStreaming) { baseLow += 400; baseHigh += 700; }
+      if (srvSilent) { baseLow += 500; baseHigh += 900; }
+
+      const priceDisplay = document.getElementById('calcPriceDisplay');
+      priceDisplay.textContent = `$${baseLow.toLocaleString()} – $${baseHigh.toLocaleString()}`;
+
+      // Update package title
+      const titleDisplay = document.getElementById('calcSummaryTitle');
+      const detailDisplay = document.getElementById('calcSummaryDetail');
+
+      const typeLabels = {
+        corporate: 'Corporate Conference / Gala Package',
+        military: 'Military Ball Honors & Celebration',
+        faith: 'Faith Conference & Worship Acoustic Setup',
+        concert: 'Concert Stage & Festival Sound Rig',
+        wedding: 'Wedding AV & DJ Conviction Experience',
+        school: 'School Dance / High-Energy Glow Party'
+      };
+
+      titleDisplay.textContent = typeLabels[type] || 'Custom Turnkey Production Package';
+      detailDisplay.textContent = `Configured for ${size === 'small' ? 'under 150' : size === 'medium' ? '150-500' : size === 'large' ? '500-1,500' : '1,500+'} attendees with professional on-site engineers.`;
+
+      // Update checkbox visual classes
+      const checkboxes = document.querySelectorAll('.service-check-box input');
+      checkboxes.forEach(cb => {
+        if (cb.checked) {
+          cb.parentElement.classList.add('active');
+        } else {
+          cb.parentElement.classList.remove('active');
+        }
+      });
+    }
+
+    // Modal controls
+    function openModal(serviceName) {
+      const modal = document.getElementById('bookingModal');
+      const serviceField = document.getElementById('modalServiceField');
+      if (serviceName) {
+        serviceField.value = serviceName;
+      }
+      modal.classList.add('active');
+    }
+
+    function openModalWithDetails() {
+      const type = document.getElementById('calcEventType').selectedOptions[0].text;
+      const price = document.getElementById('calcPriceDisplay').textContent;
+      openModal(`${type} (Est. ${price})`);
+    }
+
+    function closeModal() {
+      document.getElementById('bookingModal').classList.remove('active');
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === 'bookingModal') {
+        closeModal();
+      }
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      alert('Thank you! Your consultation request has been recorded. Kelcey McDonald will review your event specs and contact you promptly.');
+      closeModal();
+    }
+
+    // Gallery filter
+    function filterGallery(category) {
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach(b => b.classList.remove('active'));
+      event.target.classList.add('active');
+
+      const items = document.querySelectorAll('.gallery-item');
+      items.forEach(item => {
+        const itemCat = item.getAttribute('data-cat') || '';
+        if (category === 'all' || itemCat.includes(category)) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
